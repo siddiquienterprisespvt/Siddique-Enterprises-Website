@@ -46,8 +46,10 @@ export default function App() {
           item={inspectedItem}
           onClose={() => setInspectedItem(null)}
           onInquire={handleInquire}
-        />
+        /><a href="https://wa.me/923420934418" target="_blank" rel="noopener noreferrer" className="fixed bottom-5 right-5 z-50 bg-[#25D366] text-white font-bold px-4 py-3 rounded-full shadow-lg flex items-center gap-2">💬 WhatsApp Us</a>
+
       </div>
+      
     </MotionConfig>
   );
 }
